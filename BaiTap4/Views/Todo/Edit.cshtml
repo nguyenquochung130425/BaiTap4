@@ -1,0 +1,19 @@
+﻿@model BaiTap4.Models.TaskItem
+
+<h2>Sửa công việc</h2>
+
+<form asp-action="Edit" method="post">
+
+	<input type="hidden" asp-for="Id" />
+
+	<label>Tên công việc</label> <input asp-for="Name" />
+
+	<br>
+
+	<label>Hoàn thành</label> <input asp-for="IsCompleted" type="checkbox" />
+
+	<br><br>
+
+	<button type="submit">Lưu</button>
+
+</form>
